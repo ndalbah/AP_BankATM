@@ -1,0 +1,15 @@
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/bin/Debug/net7.0/prjConCsATM
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/bin/Debug/net7.0/prjConCsATM.deps.json
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/bin/Debug/net7.0/prjConCsATM.runtimeconfig.json
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/bin/Debug/net7.0/prjConCsATM.dll
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/bin/Debug/net7.0/prjConCsATM.pdb
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/obj/Debug/net7.0/prjConCsATM.csproj.AssemblyReference.cache
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/obj/Debug/net7.0/prjConCsATM.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/obj/Debug/net7.0/prjConCsATM.AssemblyInfoInputs.cache
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/obj/Debug/net7.0/prjConCsATM.AssemblyInfo.cs
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/obj/Debug/net7.0/prjConCsATM.csproj.CoreCompileInputs.cache
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/obj/Debug/net7.0/prjConCsATM.dll
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/obj/Debug/net7.0/refint/prjConCsATM.dll
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/obj/Debug/net7.0/prjConCsATM.pdb
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/obj/Debug/net7.0/prjConCsATM.genruntimeconfig.cache
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsATM/prjConCsATM/obj/Debug/net7.0/ref/prjConCsATM.dll

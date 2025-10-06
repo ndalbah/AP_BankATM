@@ -1,0 +1,16 @@
+CP001
+Bill Gates
+windows
+4000800
+CP002
+Steve Jobs
+apple
+7000300
+CP003
+Mo Salah
+liverpool
+5000500
+CP004
+Jeff Bezos
+amazon
+6000100
